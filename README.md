@@ -1,4 +1,4 @@
-# Hi, I'm Delmond Kuete Tadonfe 👋
+# Hi, I'm Delmond Kuété Tadonfé 👋
 
 ### Software Engineer | Backend & Full Stack Development | Fintech
 
